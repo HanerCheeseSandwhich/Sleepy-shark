@@ -1,38 +1,45 @@
 [gd_scene format=3 uid="uid://dmh1puga01vx2"]
 
+[ext_resource type="Script" uid="uid://bx308xogp55qj" path="res://scripts/interactable/sea_urchin_spikies.gd" id="1_1728y"]
 [ext_resource type="Texture2D" uid="uid://5xsibu5d2app" path="res://Textures/pixil-frame-0 (21).png" id="1_lta8m"]
 [ext_resource type="Texture2D" uid="uid://rx63tnxg5sdo" path="res://Textures/pixil-frame-0 (22).png" id="2_1728y"]
 [ext_resource type="Texture2D" uid="uid://b7dkwgpu573u6" path="res://Textures/pixil-frame-0 (23).png" id="3_mk3hp"]
 [ext_resource type="Texture2D" uid="uid://c1o13fegytk37" path="res://Textures/pixil-frame-0 (24).png" id="4_v3jkf"]
 
 [node name="Sea urchin spikies" type="Node2D" unique_id=424829553]
+script = ExtResource("1_1728y")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=996279846]
 texture = ExtResource("1_lta8m")
 
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=418718207]
-position = Vector2(60, -4)
+position = Vector2(93.9, 2.4000015)
 texture = ExtResource("2_1728y")
 
 [node name="Sprite2D3" type="Sprite2D" parent="." unique_id=71067050]
-position = Vector2(133, 0)
+position = Vector2(189.6, 0.5)
 texture = ExtResource("3_mk3hp")
 
 [node name="Sprite2D4" type="Sprite2D" parent="." unique_id=2056312758]
-position = Vector2(190, -3)
+position = Vector2(293.4, -1.2000008)
 texture = ExtResource("4_v3jkf")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=107086406]
 monitorable = false
 
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Area2D" unique_id=1056868027]
+position = Vector2(33.9, 6.4000015)
 polygon = PackedVector2Array(50, 6, 43, -1, 43, -11, 50, -18, 65, -20, 70, -19, 76, -13, 76, -1, 71, 5, 55, 8)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=1623528012]
-polygon = PackedVector2Array(-15, 9, -14, -7, -10, -13, 6, -15, 13, -11, 16, -2, 15, 7, 13, 12, -12, 13)
+polygon = PackedVector2Array(-15, 9, -14, -7, -10, -13, 6, -15, 13, -11, 16, -2, 15, 7, 13, 12, 2.7255173, 12.410988, -12, 13)
 
 [node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="Area2D" unique_id=1513196063]
+position = Vector2(56.6, 0.5)
 polygon = PackedVector2Array(130, 7, 122, 5, 119, 0, 118, -6, 121, -11, 126, -14, 131, -14, 138, -15, 144, -14, 148, -9, 150, -1, 147, 5, 143, 8, 135, 10)
 
 [node name="CollisionPolygon2D4" type="CollisionPolygon2D" parent="Area2D" unique_id=392186434]
+position = Vector2(103.399994, 1.7999992)
 polygon = PackedVector2Array(186, 8, 177, 2, 179, -10, 189, -15, 198, -14, 205, -6, 204, 1, 198, 8, 192, 11)
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]

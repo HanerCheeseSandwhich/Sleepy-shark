@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cw08qj5np0ldp"]
+
+[ext_resource type="Script" uid="uid://dkub1ixc7gf3f" path="res://scripts/interactable/meow.gd" id="1_8v8fm"]
+[ext_resource type="Texture2D" uid="uid://bq7dig6maourh" path="res://Textures/labubu 67.png" id="1_ntrnp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8v8fm"]
+size = Vector2(57, 33)
+
+[node name="Node2D" type="Node2D" unique_id=1713486087]
+script = ExtResource("1_8v8fm")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=368580524]
+position = Vector2(9, -6)
+scale = Vector2(1.5625, 1.375)
+texture = ExtResource("1_ntrnp")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=747232233]
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1725953697]
+position = Vector2(14.5, -6.5)
+shape = SubResource("RectangleShape2D_8v8fm")
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
