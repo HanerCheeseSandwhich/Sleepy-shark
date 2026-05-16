@@ -9,23 +9,23 @@
 [node name="Sea urchin spikies" type="Node2D" unique_id=424829553]
 script = ExtResource("1_1728y")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=996279846]
+[node name="Area2D" type="Area2D" parent="." unique_id=107086406]
+monitorable = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Area2D" unique_id=996279846]
 texture = ExtResource("1_lta8m")
 
-[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=418718207]
+[node name="Sprite2D2" type="Sprite2D" parent="Area2D" unique_id=418718207]
 position = Vector2(93.9, 2.4000015)
 texture = ExtResource("2_1728y")
 
-[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=71067050]
+[node name="Sprite2D3" type="Sprite2D" parent="Area2D" unique_id=71067050]
 position = Vector2(189.6, 0.5)
 texture = ExtResource("3_mk3hp")
 
-[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=2056312758]
+[node name="Sprite2D4" type="Sprite2D" parent="Area2D" unique_id=2056312758]
 position = Vector2(293.4, -1.2000008)
 texture = ExtResource("4_v3jkf")
-
-[node name="Area2D" type="Area2D" parent="." unique_id=107086406]
-monitorable = false
 
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Area2D" unique_id=1056868027]
 position = Vector2(33.9, 6.4000015)
